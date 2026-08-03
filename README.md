@@ -1,3 +1,6 @@
+You can find the full paper on my researchgate page: https://www.researchgate.net/publication/411144792_What_is_a_3D_artist's_thought_process_when_recreating_artwork_using_2D_3D_hybrid_techniques
+The file is unfortunately too large to add here.
+
 To replicate this study, the following documents are provided:
 
 - Experiment Explanation (Think Aloud / Focus Group): This document describes how I designed and set up the Think Aloud session and the Focus Group. It explains the goals of these experiments and how they were structured to collect the desired data.
